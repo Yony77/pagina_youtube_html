@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>YouTube</title>
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header>
+        <table width="100%">
+            <tr>
+                <td width="20%">
+                    <h1>YouTube</h1>
+                </td>
+
+                <td width="60%" align="center">
+                    <form>
+                        <input type="search" placeholder="Buscar">
+                        <button type="submit">Buscar</button>
+                    </form>
+                </td>
+
+                <td width="20%" align="right">
+                    <button>Crear</button>
+                    <button>Apps</button>
+                    <button>Notificaciones</button>
+                    <button>Perfil</button>
+                </td>
+            </tr>
+        </table>
+        <hr>
+    </header>
+
+    <!-- ================= CONTENIDO PRINCIPAL ================= -->
+    <table width="100%">
+        <tr>
+
+            <!-- ===== MENU LATERAL ===== -->
+            <td width="20%" valign="top">
+                <nav>
+                    <ul>
+                        <li><a href="#">Inicio</a></li>
+                        <li><a href="#">Shorts</a></li>
+                        <li><a href="#">Suscripciones</a></li>
+                    </ul>
+
+                    <hr>
+
+                    <ul>
+                        <li><a href="#">Biblioteca</a></li>
+                        <li><a href="#">Historial</a></li>
+                        <li><a href="#">Tus videos</a></li>
+                        <li><a href="#">Ver más tarde</a></li>
+                        <li><a href="#">Me gusta</a></li>
+                    </ul>
+
+                    <hr>
+
+                    <p><strong>Suscripciones</strong></p>
+                    <ul>
+                        <li>Canal 1</li>
+                        <li>Canal 2</li>
+                        <li>Canal 3</li>
+                    </ul>
+                </nav>
+            </td>
+
+            <!-- ===== FEED DE VIDEOS ===== -->
+            <td width="80%" valign="top">
+
+                <main>
+
+                    <!-- FILTROS -->
+                    <section>
+                        <button>Todos</button>
+                        <button>Música</button>
+                        <button>Juegos</button>
+                        <button>Programación</button>
+                        <button>En vivo</button>
+                        <button>Más</button>
+                    </section>
+
+                    <hr>
+
+                    <!-- GRID DE VIDEOS -->
+                    <section>
+                        <table width="100%">
+
+                            <!-- FILA 1 -->
+                            <tr>
+
+                                <!-- VIDEO 1 -->
+                                <td width="33%" valign="top">
+                                    <article>
+                                        <img src="https://via.placeholder.com/320x180"
+                                             width="320" height="180" alt="Video 1">
+                                        <h3>Video1</h3>
+                                        <p>Canal1</p>
+                                        <p>1M vistas • hace 1 día</p>
+                                    </article>
+                                </td>
+
+                                <!-- VIDEO 2 -->
+                                <td width="33%" valign="top">
+                                    <article>
+                                        <img src="https://via.placeholder.com/320x180"
+                                             width="320" height="180" alt="Video 2">
+                                        <h3>Video2</h3>
+                                        <p>Canal2</p>
+                                        <p>500k vistas • hace 31 días</p>
+                                    </article>
+                                </td>
+
+                                <!-- VIDEO 3 -->
+                                <td width="33%" valign="top">
+                                    <article>
+                                        <img src="https://via.placeholder.com/320x180"
+                                             width="320" height="180" alt="Video 3">
+                                        <h3>Video3</h3>
+                                        <p>Canal3</p>
+                                        <p>200k vistas • hace 1 semana</p>
+                                    </article>
+                                </td>
+
+                            </tr>
+
+                            <!-- FILA 2 -->
+                            <tr>
+
+                                <!-- VIDEO 4 (debajo del Video 1) -->
+                                <td width="33%" valign="top">
+                                    <article>
+                                        <img src="https://via.placeholder.com/320x180"
+                                             width="320" height="180" alt="Video 4">
+                                        <h3>Video4</h3>
+                                        <p>Canal2</p>
+                                        <p>500k vistas • hace 31 días</p>
+                                    </article>
+                                </td>
+
+                                <!-- Celdas vacías -->
+                                <td width="33%"></td>
+                                <td width="33%"></td>
+
+                            </tr>
+
+                        </table>
+                    </section>
+
+                </main>
+
+            </td>
+        </tr>
+    </table>
+
+    <hr>
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+        <p>© 2026 YouTube Clone – Solo HTML</p>
+    </footer>
+
+</body>
+</html>
